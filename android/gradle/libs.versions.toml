@@ -1,12 +1,12 @@
 [versions]
-agp = "8.7.0"
-kotlin = "2.0.20"
-coreKtx = "1.13.1"
+agp = "9.5.3"
+kotlin = "2.5.0"
+coreKtx = "1.20.0"
 lifecycleRuntimeKtx = "2.8.6"
-coreSplashScreen = "1.0.1"
+coreSplashScreen = "1.2.0"
 activityCompose = "1.9.2"
-composeBom = "2024.09.02"
-coroutines = "1.9.0"
+composeBom = "2026.12.00"
+coroutines = "1.11.0"
 junit = "4.13.2"
 
 [libraries]
